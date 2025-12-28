@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin+Condensed:wght@400;600;700&family=Cairo:wght@200..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cabin+Condensed:wght@400;600;700&family=Cairo:wght@200..1000&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+ /* font-family: "Open Sans", sans-serif; */
+/*  font-family: "DM Sans" ,sans-serif; */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+--main-color: #0090f0;
+  --p-color: #7b7b7b;
+  --bg-color: #F3F3F3;
+  --white-color: #fff;
+  --color-heading: #253237;
+  --border-color: #d6d6d6d5;
+}
+body{
+    background-color: white;
+    font-family: "Open Sans", sans-serif; 
+}
+img{
+    width: 100%;
+}
+h1,h2,h3,h4,h5,h6 {
+    color: var(--color-heading);
+    font-family: "DM Sans" ,sans-serif;
+}
+span{
+    color: var(--main-color);
+}
+p {
+    color: var(--p-color);
+}
+input ,button,select,textarea {
+    outline: none;
+    border: none;
+}
+a{
+    text-decoration: none;
+    color: var(--color-heading);
+}
+.container {
+    width: 90%;
+    margin:0 auto;
+    max-width: 1350px;
+}
