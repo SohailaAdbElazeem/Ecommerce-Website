@@ -1,0 +1,99 @@
+
+:root{
+--main-color: #0090f0;
+  --p-color: #7b7b7b;
+  --bg-color: #F3F3F3;
+  --white-color: #fff;
+  --color-heading: #253237;
+  --border-color: #d6d6d6d5;
+}
+
+.item-details {
+    padding: 50px 0;
+}
+.item-details .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.item-details .container .imgs-item {
+width: 40%;
+}
+.item-details .container .imgs-item .big-img {}
+.item-details .container .imgs-item .small-img {
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+.item-details .container .imgs-item .small-img img{
+     width: 24%;
+}
+.item-details .container .details-item {
+    width: 50%;
+}
+.item-details .container .details-item  h1 {
+    margin-bottom: 30px;
+color: var(--main-color);}
+
+.item-details .container .details-item  .stars{
+  margin: 15px 0;
+    display: flex;
+    gap: 5px;
+    font-size: 20px;
+}
+.item-details .container .details-item  .stars svg {
+  color: #f8d941;
+    font-size: 20px;
+}
+
+.item-details .container .details-item .price {
+    font-size: 22px;
+    margin:20px 0 ;
+}
+
+.item-details .container .details-item .h5{
+   font-weight: 500;
+   margin-bottom: 20px;
+   font-size: 20px;
+}
+.item-details .container .details-item .description{
+    line-height: 1.5;
+}
+.item-details .container .details-item .stock{
+    font-size:20px ;
+    margin: 20px 0;
+}
+
+.item-details .container .details-item .btn {
+    font-size: 16px;
+    border-radius: 2px;
+    padding: 10px 15px;
+
+}
+.item-details .container .details-item .btn svg{
+    font-size: 20px;
+}
+.item-details .container .details-item .icons {       display: flex;
+      display: flex;
+      margin: 20px 0;
+       gap: 10px;
+       transition: 0.3s;
+       padding: 10px 0;
+    
+}
+.item-details .container .details-item .icons span{
+     width: 40px;
+     height: 40px;
+     background-color: var(--bg-color);
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     cursor: pointer;
+     border-radius: 50%;
+     transition: 0.3s;
+ }
+ .item-details .container .details-item .icons span:hover{
+    background-color: var(--main-color);
+    color: var(--white-color);
+ }
+ 
